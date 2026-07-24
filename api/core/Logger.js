@@ -8,7 +8,7 @@ let dir = logDirectory ?? "logs"
 
 if(!dir) dir = path.resolve('logs')
 
-if(fs.existsSync(dir))
+if(!fs.existsSync(dir))
     fs.mkdirSync(dir)
 
 const logLevel = process.env.LOG_LEVEL || "info"
