@@ -6,9 +6,19 @@
     "auditLog": "/Users/mayang/Documents/bismillah-compro/server/api/logs/.abb6fed453ab81c674c054cd5735cf6b06fb8adc-audit.json",
     "files": [
         {
-            "date": 1784882409526,
-            "name": "/Users/mayang/Documents/bismillah-compro/server/api/logs/2026-07-24-result.log",
-            "hash": "4eeb7dbf7ec9f3611f50a89652807a1c4b50c1a6b365b7f0f58a98ce1fabd0cb"
+            "date": 1794926770979,
+            "name": "/Users/mayang/Documents/bismillah-compro/server/api/logs/2026-11-17-result.log",
+            "hash": "38f675508d02c24bcc59f2cff0f2a63e4b04249bff7fd85ed8c604eda48853ab"
+        },
+        {
+            "date": 1795859009139,
+            "name": "/Users/mayang/Documents/bismillah-compro/server/api/logs/2026-11-28-result.log",
+            "hash": "35101cc1dd219d83928bcb626324efb621dea7f93e103106450aae34d2e4e87f"
+        },
+        {
+            "date": 1796060987320,
+            "name": "/Users/mayang/Documents/bismillah-compro/server/api/logs/2026-12-01-result.log",
+            "hash": "7916d46012ac8beb45333c4d3729935a524f2b8c0ee7c5e85a23bed667332dff"
         }
     ],
     "hashType": "sha256"

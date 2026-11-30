@@ -12,7 +12,7 @@
         "dest": "/api/server.js",
         "methods": ["GET","POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
         "headers": {
-            "Access-Control-Allow-Origin": "https://www.rumahquran-alayman.com",
+            "Access-Control-Allow-Origin":[ "https://www.rumahquran-alayman.com", "https://institution-profile-aljazariyquranl.vercel.app", "https://institution-profile-admin-aljazariy.vercel.app"],
             "Access-Control-Allow-Credentials": "true",
             "Access-Control-Allow-Headers": "X-CSRF-Token, X-Requested-With, Accept, Accept-Version, Content-Length, Content-MD5, Content-Type, Date, X-Api-Version"
         }
